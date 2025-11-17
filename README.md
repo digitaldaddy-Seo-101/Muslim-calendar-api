@@ -8,9 +8,8 @@ A developer-friendly, open-source prayer times API maintained by the team behind
 
 This repository is designed for SEO discoverability: clear keywords, helpful examples, and a friendly, non-scraping approach that respects source data and encourages proper attribution.
 
-**Live project / app:** Muslim Calendar App — add your download link here.
+**Live project / app:** Muslim Calendar App — (https://muslimcalendar.app/)
 
----
 
 ## Why this repo exists
 
@@ -189,34 +188,6 @@ to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
 copies of the Software, and to permit persons to whom the Software is
 furnished to do so, subject to the following conditions:
 
-[Full MIT text here — paste the full standard MIT license when publishing]
-```
-
----
-
-## SEO & Copy Guidelines (README content to optimize)
-
-Include the following in your published repo README (we already include them above):
-
-* Primary keywords in title and first H1: `muslim prayer times api`, `muslim pro api`, `prayer times api`.
-* Add a short 2–3 paragraph introduction that mentions dev use-cases (IoT, masjid displays, websites, automation).
-* Provide clear download / app links — use absolute URLs to your product pages, App Store, Play Store.
-* Add a "Usage" section with code snippets (Python, Node) — it increases time-on-page and snippet sharing.
-* Encourage issues & forks: "Contribute if you can" — engagement signals help GitHub SEO.
-* Add a license and clear attribution to data sources (e.g., AlAdhan) to avoid scraping claims.
-
----
-
-## Publishing checklist (quick)
-
-1. Create a new GitHub repo named one of the suggested keyword-rich names.
-2. Copy files from this repo doc into the repo root.
-3. Set repo description and topics: `muslimprayer`, `prayer-times`, `islamic`, `api`, `muslimpro`, `hijri`.
-4. Add links to your website and app stores in the README.
-5. Create a short `release` (v1.0) and pin the README to the repo homepage.
-6. Share the repo link on relevant dev communities (StackOverflow, Dev.to, Reddit r/learnprogramming), product pages, and Twitter/X.
-
----
 
 ## Attribution / Ethics
 
